@@ -1,5 +1,14 @@
+
 * {
     font-family: 'inter', 'Times New Roman', Times, serif;
+}
+body {
+display: flex;
+flex-direction: column;
+align-items: center;
+overflow-x: hidden;
+margin: 0;
+padding: 0;
 }
 
 #logo {
@@ -29,7 +38,8 @@
     background-position: center;
     margin-left: 150;
     padding-bottom: 100px;
-    margin-top: 35px;
+    margin-top: 0;
+    padding-top: 0;
     width: 100vw; /* Added to make menu-superior full-width */
     margin-left: 0; /* Override to remove left margin */
     left: 0; /* Ensure it starts at the left edge */
@@ -98,7 +108,8 @@
     max-width: 1000px;
     margin: 0 auto;
     box-sizing: border-box;
-    padding: 0 20px;
+    transform: translateX(37px);
+
 }
 
 .card {
